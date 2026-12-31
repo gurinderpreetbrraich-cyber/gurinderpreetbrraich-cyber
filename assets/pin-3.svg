@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210">
+<style>text{font-family:Arial,Helvetica,sans-serif}
+.scene *{transform-box:fill-box;transform-origin:center}
+.scene [style*="movegrow"]{transform-origin:left}
+@keyframes movepulse{50%{opacity:.15}}@keyframes moverise{50%{transform:translateY(-14px)}}@keyframes moveright{0%,100%{opacity:0}20%,80%{opacity:1}100%{transform:translateX(42px)}}@keyframes moveleft{0%,100%{opacity:0}20%,80%{opacity:1}100%{transform:translateX(-42px)}}@keyframes movespin{to{transform:rotate(360deg)}}@keyframes movegrow{0%,100%{transform:scaleX(.1)}45%,85%{transform:scaleX(1)}}@keyframes movedraw{0%,100%{stroke-dashoffset:1}60%,90%{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.scene *{animation:none!important;stroke-dasharray:none}}
+</style>
+<rect width="900" height="210" fill="#171922"/>
+<g fill="#F7F6F1">
+<text x="40" y="43" style="font:14px monospace;letter-spacing:1.5px">03 / TYPESCRIPT</text>
+<text x="37" y="125" font-size="55" font-weight="700" letter-spacing="-1">Godotwright</text>
+<text x="40" y="172" font-size="20">MCP server, CLI and Claude Code plugin…</text></g>
+<svg x="555" y="15" width="300" height="180" overflow="hidden">
+<g class="scene" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="50" y="40" width="200" height="100" rx="2" style="" fill="none" stroke="#F7F6F1"/><rect x="60" y="50" width="180" height="80" rx="2" style="animation:movepulse 8s ease-in-out -7s infinite" fill="#6578ff" stroke="none"/><polyline points="70 70 230 70" style="animation:movedraw 8s ease-in-out -6s infinite" fill="none" stroke="#FFCE77" pathLength="1" stroke-dasharray="1"/><polyline points="70 90 230 90" style="animation:movedraw 8s ease-in-out -5s infinite" fill="none" stroke="#FFCE77" pathLength="1" stroke-dasharray="1"/><polyline points="70 110 150 110" style="animation:movedraw 8s ease-in-out -4s infinite" fill="none" stroke="#FFCE77" pathLength="1" stroke-dasharray="1"/><circle cx="250" cy="140" r="20" style="animation:movespin 8s ease-in-out -8s infinite" fill="#F7F6F1" stroke="none"/><polygon points="240 130 260 130 250 110" style="animation:moverise 8s ease-in-out -3s infinite" fill="#FFCE77" stroke="none"/><rect x="100" y="150" width="100" height="10" rx="2" style="animation:movegrow 8s ease-in-out -6s infinite" fill="#F7F6F1" stroke="none"/></g></svg></svg>

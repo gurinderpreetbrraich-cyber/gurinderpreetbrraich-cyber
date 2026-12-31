@@ -61,6 +61,16 @@ A Go API and background worker handle assessments. The Next.js dashboard present
 
 </details>
 
+---
+
+<a href="https://github.com/gurinderpreetbrraich-cyber/Godotwright"><img width="100%" src="assets/pin-3.svg" alt="gurinderpreetbrraich-cyber/Godotwright"></a>
+
+<p>MCP server&#44; CLI and Claude Code plugin that make Claude Code&#44; Codex&#44; Cursor and any coding agent better at Godot 4&#58; offline Godot 4&#46;7 API&#44; AAA GDScript review&#44; headless checks and tests&#44; Godot 3 to 4 migration&#44; and 3D models from code&#46;</p>
+
+<code>TypeScript</code> <code>GDScript</code> <code>JavaScript</code> <code>Dockerfile</code>
+
+<a href="https://github.com/gurinderpreetbrraich-cyber/Godotwright">gurinderpreetbrraich-cyber/Godotwright ↗</a>
+
 <!-- /selected -->
 
 ## Open-source contributions
@@ -102,7 +112,7 @@ Each block represents a public pull request I opened. Ivory blocks are for my re
 
 <!-- updated -->
 
-_Last updated 31 Dec 2026 · 04:58 UTC_
+_Last updated 31 Dec 2026 · 13:57 UTC_
 
 <!-- /updated -->
 
@@ -112,9 +122,9 @@ _Last updated 31 Dec 2026 · 04:58 UTC_
 
 <!-- snake -->
 
-<img width="100%" src="assets/snake.svg" alt="Snake OS · 101 contributions across 12 active days">
+<img width="100%" src="assets/snake.svg" alt="Snake OS · 102 contributions across 12 active days">
 
-<p align="center"><sub>101 contributions across 12 active days · 01 Jan 2026 – 31 Dec 2026</sub></p>
+<p align="center"><sub>102 contributions across 12 active days · 01 Jan 2026 – 31 Dec 2026</sub></p>
 
 <!-- /snake -->
 
@@ -147,7 +157,7 @@ C++ · 268 &nbsp; C · 1 &nbsp; Streak · 70 days
 
 🏅 50 Days Badge 2026 · 100 Days Badge 2026
 
-_Last updated 31 Dec 2026 · 04:58 UTC_
+_Last updated 31 Dec 2026 · 13:57 UTC_
 
 <!-- /leetcode -->
 
