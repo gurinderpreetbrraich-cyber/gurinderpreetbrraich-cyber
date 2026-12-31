@@ -105,11 +105,11 @@ My contributions span machine learning documentation, static analysis, developer
 
 <!-- snake -->
 
-<a href="https://gurinderpreetbrraich-cyber.github.io/gurinderpreetbrraich-cyber/"><img width="100%" src="assets/snake.svg" alt="Play Snake OS · 107 contributions across 12 active days"></a>
+<a href="https://gurinderpreetbrraich-cyber.github.io/gurinderpreetbrraich-cyber/"><img width="100%" src="assets/snake.svg" alt="Play Snake OS · 109 contributions across 12 active days"></a>
 
-<p align="center"><a href="https://gurinderpreetbrraich-cyber.github.io/gurinderpreetbrraich-cyber/"><b>Play Snake OS ↗</b></a> · Arcade &amp; Daily Challenge</p>
+<p align="center"><a href="https://gurinderpreetbrraich-cyber.github.io/gurinderpreetbrraich-cyber/"><b>Play Snake OS ↗</b></a> · <a href="https://gurinderpreetbrraich-cyber.github.io/gurinderpreetbrraich-cyber/#leaderboard">Global leaderboard ↗</a></p>
 
-<p align="center"><sub>107 contributions across 12 active days · 01 Jan 2026 – 31 Dec 2026</sub></p>
+<p align="center"><sub>109 contributions across 12 active days · 01 Jan 2026 – 31 Dec 2026</sub></p>
 
 <!-- /snake -->
 
@@ -142,7 +142,7 @@ C++ · 268 &nbsp; C · 1 &nbsp; Streak · 70 days
 
 🏅 50 Days Badge 2026 · 100 Days Badge 2026
 
-_Last updated 31 Dec 2026 · 14:45 UTC_
+_Last updated 31 Dec 2026 · 14:49 UTC_
 
 <!-- /leetcode -->
 
