@@ -1,44 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="502" viewBox="0 0 900 502">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="614" viewBox="0 0 900 614">
 <title>CodeHolic — Developer tools</title>
 <style>
 text{font-family:Arial,Helvetica,sans-serif;fill:#191B21;font-size:21px}
 .label{font-size:22px;font-weight:700;letter-spacing:-.6px}
 .mono{font:16px monospace;letter-spacing:1px}
 .select{animation:browse 15s steps(1,end) infinite}
-@keyframes browse{0%{transform:translateY(0px)}16.666666666666668%{transform:translateY(58px)}33.333333333333336%{transform:translateY(116px)}50%{transform:translateY(174px)}66.66666666666667%{transform:translateY(232px)}83.33333333333333%{transform:translateY(290px)}100%{transform:translateY(0)}}
-@media(prefers-reduced-motion:reduce){.select{animation:none}}
+.highlight{animation:light 15s steps(1,end) infinite}
+@keyframes light{0%{opacity:.1}16.6667%,100%{opacity:0}}
+@keyframes browse{0.000%{transform:translateY(0px)}16.667%{transform:translateY(58px)}33.333%{transform:translateY(144px)}50.000%{transform:translateY(202px)}66.667%{transform:translateY(288px)}83.333%{transform:translateY(346px)}100%{transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.select,.highlight{animation:none}}
 </style>
-<rect width="900" height="502" fill="#E9E6D8"/>
-<rect x="32" y="30" width="842" height="448" fill="#191B21"/>
-<g stroke="#191B21" stroke-width="2"><rect x="25" y="23" width="842" height="448" fill="#F7F6F1"/>
-<path d="M25 74H867M25 422H867M43 40h17v17H43z" fill="none"/>
-<path d="M75 40H303M589 40H849"/><path d="M75 45H303M589 45H849"/><path d="M75 50H303M589 50H849"/><path d="M75 55H303M589 55H849"/>
-</g>
+<rect width="900" height="614" fill="#E9E6D8"/>
+<rect x="32" y="30" width="842" height="560" fill="#191B21"/>
+<g stroke="#191B21" stroke-width="2"><rect x="25" y="23" width="842" height="560" fill="#F7F6F1"/>
+<path d="M25 74H867M25 534H867M43 40h17v17H43z" fill="none"/>
+<path d="M75 40H303M589 40H849M75 45H303M589 45H849M75 50H303M589 50H849M75 55H303M589 55H849"/></g>
 <text x="446" y="56" text-anchor="middle" class="label">Developer Toolkit</text>
-<g class="select"><rect x="26" y="75" width="840" height="56" fill="#253FF4" opacity=".1"/><rect x="26" y="75" width="6" height="56" fill="#253FF4"/>
-<path d="M827 95v27l7-7 6 11 5-3-6-11h10z" fill="#FFCE77" stroke="#191B21" stroke-width="2"/></g>
 <g transform="translate(0 74)">
+<rect class="highlight" style="animation-delay:-15.0s" x="26" y="1" width="840" height="56" fill="#253FF4" opacity="0"/>
 <path d="M4 9l-5 6 5 6m14-12 5 6-5 6M14 4L8 26" transform="translate(52 14)" fill="none" stroke="#253FF4" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="99" y="36" class="label">Languages</text><text x="250" y="36">Python · C · C++ · Go · JavaScript · TypeScript</text>
-</g>
-<g transform="translate(0 132)">
+<path d="M26 0H866" stroke="#191B21" opacity=".16"/></g><g transform="translate(0 132)">
+<rect class="highlight" style="animation-delay:-12.5s" x="26" y="1" width="840" height="84" fill="#253FF4" opacity="0"/>
 <path d="M-2 5h27v21H-2zM-2 11h27M3 8h1m4 0h1" transform="translate(52 14)" fill="none" stroke="#253FF4" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="99" y="36" class="label">Frontend</text><text x="250" y="36">React · Next.js · Tailwind CSS · shadcn/ui · Vite</text>
-<path d="M26 0H866" stroke="#191B21" opacity=".16"/></g>
-<g transform="translate(0 190)">
+<text x="99" y="36" class="label">Frontend</text><text x="250" y="36">React · Next.js · Tailwind CSS · shadcn/ui · Vite</text><text x="250" y="64">HTML · CSS · React Router</text>
+<path d="M26 0H866" stroke="#191B21" opacity=".16"/></g><g transform="translate(0 218)">
+<rect class="highlight" style="animation-delay:-10.0s" x="26" y="1" width="840" height="56" fill="#253FF4" opacity="0"/>
 <path d="M11 1L24 8v14L11 29-2 22V8zM-2 8l13 7 13-7M11 15v14" transform="translate(52 14)" fill="none" stroke="#253FF4" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="99" y="36" class="label">Graphics</text><text x="250" y="36">Three.js · WebGL · GSAP · SVG</text>
-<path d="M26 0H866" stroke="#191B21" opacity=".16"/></g>
-<g transform="translate(0 248)">
+<text x="99" y="36" class="label">Graphics</text><text x="250" y="36">Three.js · WebGL · GSAP · SVG · Lenis</text>
+<path d="M26 0H866" stroke="#191B21" opacity=".16"/></g><g transform="translate(0 276)">
+<rect class="highlight" style="animation-delay:-7.5s" x="26" y="1" width="840" height="84" fill="#253FF4" opacity="0"/>
 <path d="M-2 4h27v9H-2zM-2 17h27v9H-2zM3 8h2m-2 13h2" transform="translate(52 14)" fill="none" stroke="#253FF4" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="99" y="36" class="label">Backend</text><text x="250" y="36">Node.js · PostgreSQL · OpenAPI · Clerk</text>
-<path d="M26 0H866" stroke="#191B21" opacity=".16"/></g>
-<g transform="translate(0 306)">
+<text x="99" y="36" class="label">Backend</text><text x="250" y="36">Node.js · PostgreSQL · OpenAPI · Clerk</text><text x="250" y="64">Vercel Functions</text>
+<path d="M26 0H866" stroke="#191B21" opacity=".16"/></g><g transform="translate(0 362)">
+<rect class="highlight" style="animation-delay:-5.0s" x="26" y="1" width="840" height="56" fill="#253FF4" opacity="0"/>
 <path d="M-1 26V16h5v10zm10 0V4h5v22zm10 0V10h5v16z" transform="translate(52 14)" fill="none" stroke="#253FF4" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="99" y="36" class="label">AI &amp; data</text><text x="250" y="36">Gemini API · NumPy · pandas · Matplotlib · Seaborn</text>
-<path d="M26 0H866" stroke="#191B21" opacity=".16"/></g>
-<g transform="translate(0 364)">
+<path d="M26 0H866" stroke="#191B21" opacity=".16"/></g><g transform="translate(0 420)">
+<rect class="highlight" style="animation-delay:-2.5s" x="26" y="1" width="840" height="112" fill="#253FF4" opacity="0"/>
 <path d="M-2 4h27v22H-2zM3 10l5 5-5 5m9 0h7" transform="translate(52 14)" fill="none" stroke="#253FF4" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="99" y="36" class="label">Dev tools</text><text x="250" y="36">Git · GitHub Actions · Docker Compose · Vercel</text>
+<text x="99" y="36" class="label">Dev tools</text><text x="250" y="36">Git · GitHub Actions · Docker Compose · Vercel</text><text x="250" y="64">VS Code · ESLint · Docker · Go modules · Make</text><text x="250" y="92">npm · Oxlint · Puppeteer</text>
 <path d="M26 0H866" stroke="#191B21" opacity=".16"/></g>
-<text x="47" y="453" class="mono">06 GROUPS</text><text x="844" y="453" class="mono" text-anchor="end">SYSTEM 01 / GB</text></svg>
+<g class="select"><rect x="26" y="75" width="6" height="56" fill="#253FF4"/>
+<path d="M827 95v27l7-7 6 11 5-3-6-11h10z" fill="#FFCE77" stroke="#191B21" stroke-width="2"/></g>
+<text x="47" y="565" class="mono">06 GROUPS</text><text x="844" y="565" class="mono" text-anchor="end">SYSTEM 01 / GB</text></svg>

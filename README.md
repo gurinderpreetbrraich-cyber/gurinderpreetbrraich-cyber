@@ -146,12 +146,16 @@ _Last updated 31 Dec 2026 · 04:26 UTC_
 <details>
 <summary>View the full toolkit and where I use it</summary>
 
+<!-- toolkit -->
+
 - **Languages** — Python · C · C++ · Go · JavaScript · TypeScript
-- **Frontend** — React · Next.js · Tailwind CSS · shadcn/ui · Vite · HTML · CSS
+- **Frontend** — React · Next.js · Tailwind CSS · shadcn/ui · Vite · HTML · CSS · React Router
 - **Graphics** — Three.js · WebGL · GSAP · SVG · Lenis
 - **Backend** — Node.js · PostgreSQL · OpenAPI · Clerk · Vercel Functions
 - **AI & data** — Gemini API · NumPy · pandas · Matplotlib · Seaborn
-- **Dev tools** — Git · GitHub Actions · Docker Compose · Vercel · VS Code · ESLint
+- **Dev tools** — Git · GitHub Actions · Docker Compose · Vercel · VS Code · ESLint · Docker · Go modules · Make · npm · Oxlint · Puppeteer
+
+<!-- /toolkit -->
 
 [Argus](https://github.com/gurinderpreetbrraich-cyber/argus) combines React, Three.js and the Gemini API. [PQC Scanner](https://github.com/gurinderpreetbrraich-cyber/pqc-scanner) pairs a Go API and PostgreSQL with a Next.js frontend. Python and GitHub Actions refresh the statistics on this profile.
 
