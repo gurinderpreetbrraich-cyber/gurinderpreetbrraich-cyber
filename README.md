@@ -107,7 +107,7 @@ My contributions span machine learning documentation, static analysis, developer
 
 <a href="https://gurinderpreetbrraich-cyber.github.io/gurinderpreetbrraich-cyber/"><img width="100%" src="assets/snake.svg" alt="Play Snake OS · 109 contributions across 12 active days"></a>
 
-<p align="center"><a href="https://gurinderpreetbrraich-cyber.github.io/gurinderpreetbrraich-cyber/"><b>Play Snake OS ↗</b></a> · <a href="https://gurinderpreetbrraich-cyber.github.io/gurinderpreetbrraich-cyber/#leaderboard">Global leaderboard ↗</a></p>
+<p align="center"><a href="https://gurinderpreetbrraich-cyber.github.io/gurinderpreetbrraich-cyber/"><b>Play Snake OS ↗</b></a></p>
 
 <p align="center"><sub>109 contributions across 12 active days · 01 Jan 2026 – 31 Dec 2026</sub></p>
 

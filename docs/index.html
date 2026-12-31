@@ -7,66 +7,47 @@
 <meta name="description" content="Play Snake OS on Gurinderpreet's GitHub contribution history. Collect active days, chase a personal best or try today's challenge.">
 <title>Snake OS — CodeHolic Arcade</title>
 <link rel="icon" href="icon.svg">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <script src="engine.js" defer></script>
-<script src="game.js?v=3" defer></script>
+<script src="game.js?v=4" defer></script>
 </head>
 <body>
 <main id="app">
 <nav><a href="https://github.com/gurinderpreetbrraich-cyber#contribution-arcade">← <span>Back to </span>GitHub</a>
 <div class="options"><button id="audio" aria-pressed="false">Sound off</button><button id="full">Full screen</button></div></nav>
 <section class="window">
-<header><i></i><b></b><span>Snake OS — World Arcade</span><b></b><i></i></header>
+<header><i></i><b></b><span>Snake OS — Arcade Edition</span><b></b><i></i></header>
 <div class="dashboard">
 <div class="name"><img src="icon.svg" width="55" height="60" alt=""><div><h1>SNAKE<em>.exe</em></h1><div class="micro">GURINDERPREET / GB–01</div></div></div>
 <div class="metrics">
 <div>Score<strong id="score">000</strong></div><div>Target<strong id="target">—</strong></div><div>Best<strong id="best">000</strong></div>
 </div>
 </div>
-<div class="switcher"><button data-page="play">▷ Play</button><button data-page="leaderboard">Leaderboard</button><button data-page="records">My records</button></div>
+<div class="switcher"><button data-page="play">▷ Play</button><button data-page="records">My records</button></div>
 <section id="play">
 <div class="modes"><div class="pair"><button id="arcade" aria-pressed="true">Arcade</button><button id="daily" aria-pressed="false">Daily challenge</button></div><div class="micro" id="source">Loading calendar…</div></div>
 <div class="map"><canvas width="1800" height="230" id="map" aria-label="GitHub contribution calendar. Collected dates turn blue."></canvas></div>
 <div class="field">
 <canvas width="1800" height="900" id="board" aria-label="Snake playing field. Use arrow keys, WASD, swipe or directional buttons."></canvas>
-<div id="veil"><div class="dialog"><div class="micro" id="badge">SYSTEM 01</div><h2 id="message">Ready to play?</h2><p id="instructions">Collect orange pixels. Avoid the walls and your tail.</p><div class="actions"><button class="primary" id="start" disabled>Loading…</button><button id="publish" hidden>Submit score ↗</button><button id="share" hidden>Share score ↗</button></div></div></div>
+<div id="veil"><div class="dialog"><div class="micro" id="badge">SYSTEM 01</div><h2 id="message">Ready to play?</h2><p id="instructions">Collect orange pixels. Avoid the walls and your tail.</p><div class="actions"><button class="primary" id="start" disabled>Loading…</button><button id="share" hidden>Share score ↗</button></div></div></div>
 </div>
 <div class="tools"><div id="event" aria-live="polite">Arrow keys or WASD to steer · Space to pause</div><div class="options"><button id="pause" disabled>Pause</button><button id="restart" disabled>Restart</button><button id="speed">Normal ▾</button></div></div>
 </section>
-<section id="leaderboard" class="extra" hidden>
-<div class="hero"><div><div class="micro">COMPETITIVE MODE / 01</div><h2>World<br><em>Leaderboard.</em></h2>
-<p>One board for everyone. Your best daily run counts.</p></div>
-<div id="podium"></div></div>
-<div class="line"><h3 id="rankTitle">Today's rankings</h3><div class="pair"><button data-period="daily">Daily</button><button data-period="weekly">Weekly</button><button data-period="all">All-time</button></div></div>
-<div id="ranks" aria-live="polite"></div>
-<p id="boardNote"></p>
-<div class="line panel"><div><b id="position">Join the daily challenge</b><div id="feedback" role="status"></div></div><button class="primary challenge">Play daily ↗</button></div>
-<p>Highest points win. Ties go to more active days collected, then shorter game time. Weekly scores start on Monday. Only completed daily rounds you choose to submit are public.</p>
-</section>
 <section id="records" class="extra" hidden>
-<div class="hero"><div><div class="micro">PLAYER / LOCAL RECORDS</div><h2 id="identity">Guest</h2><p>Records and achievements are saved in this browser.</p></div><div id="trophy"></div></div>
+<div class="hero"><div><div class="micro">PLAYER / LOCAL RECORDS</div><h2 id="identity">My records</h2><p>Records and achievements are saved in this browser.</p></div><div id="trophy"></div></div>
 <div id="stats"></div><div class="line"><h3>Achievements</h3><b id="unlock"></b></div>
-<div id="badges"></div><div class="line panel"><span>Compete on the same daily board.</span><button class="primary challenge">Play daily ↗</button></div>
+<div id="badges"></div><div class="line panel"><span>Try today's challenge.</span><button class="primary challenge">Play daily ↗</button></div>
 </section>
 <footer><span id="stage">STAGE 01</span><span id="status">READY</span><span id="left">— DAYS LEFT</span></footer>
 </section>
 <div class="dpad" aria-label="Directional controls"><button data-dir="up" aria-label="Up">↑</button><button data-dir="left" aria-label="Left">←</button><button data-dir="down" aria-label="Down">↓</button><button data-dir="right" aria-label="Right">→</button></div>
 <div class="legend"><span><i></i>Snake</span><span><i></i>Active day</span><span><i></i>10+ contributions</span><button id="help">How to play</button></div>
-<dialog id="submitBox">
-<form method="dialog"><button class="x" aria-label="Close">×</button></form>
-<form id="nicknameForm">
-<div class="micro" id="runSummary"></div><h2>Enter your name.</h2>
-<label for="nickname">Public arcade nickname</label>
-<input id="nickname" required minlength="2" maxlength="16" autocomplete="off" pattern="[A-Za-z0-9_\-]{2,16}" placeholder="2–16 letters, numbers, _ or -">
-<p>Your nickname, points, collected days and game time appear publicly. Use an alias. This browser stores your guest key and sends it to the leaderboard to identify your runs. Clearing site data loses access to your nickname. Submitted scores remain public.</p>
-<p id="submitNote" role="status"></p><button id="submitRun" class="primary">Submit score ↗</button>
-</form></dialog>
 <dialog id="modal"><form method="dialog"><button aria-label="Close" class="x">×</button></form>
 <div id="guide"><div class="micro">ARCADE MANUAL / 01</div><h2>How to play</h2>
 <p>Each orange square is a real day from my GitHub calendar. Collect it to earn that day's contribution count. The five outlined dates on the calendar are in play. Collected dates turn blue.</p>
 <p>Use the arrow keys, WASD, a swipe or the direction buttons. Press Space to pause and R to restart. Walls and your own tail end the run.</p>
 <p>Clear all active days to win. The snake speeds up every three days you collect and grows to a maximum of 32 segments.</p>
-<p>Arcade shuffles the latest calendar each round. Daily Challenge uses the same starting layout, date order and speed for everyone until the next UTC daily refresh. Local bests stay on this device. Choose Daily challenge to compete. Collect at least one square and submit after the round. The server replays your moves to calculate points and game time, excluding pauses. Your first accepted nickname is reserved for this browser.</p></div>
+<p>Arcade shuffles the latest calendar each round. Daily Challenge uses the same starting layout, date order and speed for everyone until the next UTC daily refresh. Local bests stay on this device.</p></div>
 <div id="cardPanel" hidden><div class="micro">CODEHOLIC / SCORE CARD</div><h2>Your run</h2><canvas width="1200" height="630" id="card"></canvas>
 <div class="actions"><button id="save" class="primary">Save PNG</button><button id="send">Share ↗</button><button id="copy">Copy result</button></div><p id="notice" role="status"></p></div>
 </dialog>
