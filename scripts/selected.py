@@ -7,7 +7,7 @@ import time
 import urllib.request
 from html import escape
 from pathlib import Path
-from xml.etree import ElementTree
+from motion import artwork
 
 from toolkit import OWNER
 
@@ -54,56 +54,6 @@ def pinned_projects():
             time.sleep(2 ** attempt)
 
 
-def artwork(index, name, language):
-    # Alternate the same palette as the two hand-drawn banners.
-    bg, ink, accent = (('#253FF4', '#F7F6F1', '#FFCE77') if index % 2 else
-                       ('#E9E6D8', '#191B21', '#253FF4'))
-    title = textwrap.shorten(name.replace('-', ' ').replace('_', ' '), 28, placeholder='…')
-    if len(title) < 2:
-        title = name[:25] + '…'
-    title = title[:1].upper() + title[1:]
-    width = sum(1.45 if c in 'MWmw' else 1 for c in title)
-    size = min(70, int(645 / width))
-    label = escape(language[:28].upper())
-    mode = (index - 1) % 3
-    if mode == 0:
-        # Orbiting satellites
-        shapes = ''.join(
-            f'<g transform="rotate({a})"><ellipse rx="121" ry="42"/>'
-            f'<circle cx="121" r="7" fill="{accent}"/></g>' for a in (-36, 0, 36))
-        shapes += f'<circle r="18" fill="{accent}"/>'
-        frames = '0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}'
-    elif mode == 1:
-        # Floating isometric layers
-        shapes = ''.join(
-            f'<path d="M-104 {y}l104 -37 104 37-104 37Z" fill="{bg}"/>'
-            for y in range(40, -41, -16))
-        shapes += f'<path d="M-36 -40L0 -54 36 -40 0 -26Z" fill="{accent}"/>'
-        frames = '0%,100%{transform:translateY(7px)}50%{transform:translateY(-7px)}'
-    else:
-        # Rotating signal dial
-        shapes = ''.join(f'<path transform="rotate({a})" d="M0 -46V-{91 if a%30==0 else 76}"/>'
-                         for a in range(0, 360, 6))
-        shapes += f'<circle r="30"/><circle cy="-46" r="9" fill="{accent}"/>'
-        frames = 'to{transform:rotate(360deg)}'
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210">
-<style>
-text{{font-family:Arial,Helvetica,sans-serif}}
-.motion{{animation:move {18 if mode==2 else 7}s {'linear' if mode==2 else 'ease-in-out'} infinite}}
-@keyframes move{{{frames}}}
-@media(prefers-reduced-motion:reduce){{.motion{{animation:none}}}}
-</style>
-<rect width="900" height="210" fill="{bg}"/>
-<g fill="{ink}">
-<text x="40" y="43" style="font:14px monospace;letter-spacing:1.5px">{index:02} / {label}</text>
-<text x="37" y="125" font-size="{size}" font-weight="700" letter-spacing="-1">{escape(title)}</text>
-<text x="40" y="172" font-size="21">Selected work · CodeHolic</text></g>
-<g transform="translate(706 105)" stroke="{ink if index%2 else accent}" stroke-width="2" fill="none">
-<g class="motion">{shapes}</g></g></svg>'''
-    ElementTree.fromstring(svg)
-    return svg
-
-
 def card(repo, index, images):
     full = repo['nameWithOwner']
     if not re.fullmatch(r'[a-zA-Z0-9-]+/[a-zA-Z0-9_.-]+', full):
@@ -115,9 +65,8 @@ def card(repo, index, images):
         images[original] = re.sub(r'>[0-9]{2} / ', f'>{index:02} / ', svg, count=1)
         return Path(f'scripts/{name}.md').read_text().strip()
 
-    language = (repo['primaryLanguage'] or {}).get('name', 'Project')
     stem = f'pin-{index}'
-    images[stem] = artwork(index, name, language)
+    images[stem] = artwork(repo, index)
     url = 'https://github.com/' + full
     parts = [f'<a href="{url}"><img width="100%" src="assets/{stem}.svg" alt="{full}"></a>']
     # Keep arbitrary repository descriptions out of Markdown and HTML syntax.
@@ -135,6 +84,7 @@ def card(repo, index, images):
 
 
 def selected():
+    print('Gemini secret:', 'configured' if os.getenv('GEMINI_FREE_API_KEY') else 'absent, local mode')
     projects = [r for r in pinned_projects() if not r['isPrivate']
                 and r['nameWithOwner'].lower() not in {OWNER+'/'+OWNER, OWNER+'/clone'}]
     images = {}

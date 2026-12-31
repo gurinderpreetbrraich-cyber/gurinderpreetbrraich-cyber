@@ -16,8 +16,11 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+      - name: Check animation renderer
+        run: python3 scripts/test_selected.py
       - name: Refresh public statistics
         env:
+          GEMINI_FREE_API_KEY: ${{ secrets.GEMINI_FREE_API_KEY }}
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/update.py
       - name: Publish successful updates

@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="900" height="210">
-<style>text{font-family:Arial,Helvetica,sans-serif}.m{font:14px monospace;letter-spacing:1.5px}.b{font-weight:bold;letter-spacing:-3px}.s{font-family:Georgia,serif;font-style:italic;letter-spacing:-3px}.eye{animation:look 7s ease-in-out infinite}@keyframes look{30%{transform:translateX(23px)}65%{transform:translateX(-23px)}}
+<style>.blink{transform-origin:700px 105px;animation:blink 7s infinite}@keyframes blink{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.05)}}.focus{animation:focus 7s infinite}@keyframes focus{0%,100%{opacity:.15}30%,65%{opacity:1}}
+text{font-family:Arial,Helvetica,sans-serif}.m{font:14px monospace;letter-spacing:1.5px}.b{font-weight:bold;letter-spacing:-3px}.s{font-family:Georgia,serif;font-style:italic;letter-spacing:-3px}.eye{animation:look 7s ease-in-out infinite}@keyframes look{30%{transform:translateX(23px)}65%{transform:translateX(-23px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect width="900" height="210" fill="#253FF4"/>
 <g fill="#F7F6F1"><text x="40" y="43" class="m">01 / ARTIFICIAL INTELLIGENCE</text>
 <text x="37" y="128" class="b" font-size="77">Argus.</text>
 <text x="40" y="172" font-size="21">Reasoning integrity auditor</text></g>
 <g fill="none" stroke="#F7F6F1" opacity=".4"><path d="M540 105Q700 -73 860 105Q700 283 540 105Z"/><path d="M543 105Q700 -68 857 105Q700 278 543 105Z"/><path d="M546 105Q700 -63 854 105Q700 273 546 105Z"/><path d="M549 105Q700 -58 851 105Q700 268 549 105Z"/><path d="M552 105Q700 -53 848 105Q700 263 552 105Z"/><path d="M555 105Q700 -48 845 105Q700 258 555 105Z"/><path d="M558 105Q700 -43 842 105Q700 253 558 105Z"/><path d="M561 105Q700 -38 839 105Q700 248 561 105Z"/><path d="M564 105Q700 -33 836 105Q700 243 564 105Z"/><path d="M567 105Q700 -28 833 105Q700 238 567 105Z"/><path d="M570 105Q700 -23 830 105Q700 233 570 105Z"/><path d="M573 105Q700 -18 827 105Q700 228 573 105Z"/><path d="M576 105Q700 -13 824 105Q700 223 576 105Z"/><path d="M579 105Q700 -8 821 105Q700 218 579 105Z"/><path d="M582 105Q700 -3 818 105Q700 213 582 105Z"/><path d="M585 105Q700 2 815 105Q700 208 585 105Z"/></g>
-<path d="M582 105Q700 -8 818 105Q700 218 582 105Z" fill="#253FF4" stroke="#F7F6F1" stroke-width="2"/>
-<g class="eye"><circle cx="700" cy="105" r="39" fill="#F7F6F1"/><circle cx="700" cy="105" r="21" fill="#191B21"/><circle cx="708" cy="96" r="7" fill="#FFCE77"/></g></svg>
+<g class="blink"><path d="M582 105Q700 -8 818 105Q700 218 582 105Z" fill="#253FF4" stroke="#F7F6F1" stroke-width="2"/>
+<g class="eye"><circle cx="700" cy="105" r="39" fill="#F7F6F1"/><circle cx="700" cy="105" r="21" fill="#191B21"/><circle cx="708" cy="96" r="7" fill="#FFCE77"/></g></g><path class="focus" d="M560 55V38H577M823 38H840V55M560 155V172H577M823 172H840V155" fill="none" stroke="#FFCE77" stroke-width="2"/></svg>
