@@ -27,7 +27,11 @@ def check():
             try:
                 return original(*args)
             except urllib.error.HTTPError as e:
-                raise SystemExit(f'Gemini HTTP {e.code}') from None
+                raw = e.read(4096).lower()
+                reason = next((tag for tag in ('api_key_invalid','api key not valid',
+                    'schema','too many states','invalid json','not supported',
+                    'quota','permission','model','argument') if tag.encode() in raw),'request')
+                raise SystemExit(f'Gemini HTTP {e.code}: {reason}') from None
             except ValueError as e:
                 reason = str(e) if str(e) in {
                     'Invalid scene','Invalid layer','Invalid style','Invalid number',

@@ -76,19 +76,19 @@ def validate(layers):
 def generate(meta, previous, key):
     # Typed fields prevent mixed array positions and unsupported motion names.
     fields = {
-        'shape': {'type':'STRING','enum':['line','poly','rect','box','circle']},
-        'color': {'type':'STRING','enum':['ink','paper','accent','soft']},
-        'motion': {'type':'STRING','enum':list(MOTIONS)},
-        'delay': {'type':'INTEGER','minimum':0,'maximum':6},
-        'coords': {'type':'ARRAY','items':{'type':'INTEGER','minimum':0,'maximum':300},
+        'shape': {'type':'string','enum':['line','poly','rect','box','circle']},
+        'color': {'type':'string','enum':['ink','paper','accent','soft']},
+        'motion': {'type':'string','enum':list(MOTIONS)},
+        'delay': {'type':'integer','minimum':0,'maximum':6},
+        'coords': {'type':'array','items':{'type':'integer','minimum':0,'maximum':300},
                    'minItems':3,'maxItems':20},
     }
-    schema = {'type':'ARRAY','minItems':5,'maxItems':22,
-              'items':{'type':'OBJECT','properties':fields,'required':list(fields)}}
+    schema = {'type':'array',
+              'items':{'type':'object','properties':fields,'required':list(fields)}}
 
     prompt = PROMPT + json.dumps([p[:3] for p in previous[-5:]]) + '\nPROJECT\n'+json.dumps(meta)
     body = {'contents':[{'parts':[{'text':prompt}]}],
-            'generationConfig':{'responseMimeType':'application/json','responseSchema':schema,'maxOutputTokens':8192}}
+            'generationConfig':{'responseMimeType':'application/json','responseJsonSchema':schema,'maxOutputTokens':8192}}
     request = urllib.request.Request(
         f'https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent',
         json.dumps(body).encode(), {'Content-Type':'application/json','x-goog-api-key':key})
