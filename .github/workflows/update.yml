@@ -24,7 +24,9 @@ jobs:
       - name: Check animation renderer
         run: python3 scripts/test_selected.py
       - name: Test contribution arcade
-        run: python3 scripts/test_snake.py
+        run: |
+          python3 scripts/test_snake.py
+          node scripts/test_game.cjs
       - name: Refresh public statistics
         env:
           GEMINI_FREE_API_KEY: ${{ secrets.GEMINI_FREE_API_KEY }}

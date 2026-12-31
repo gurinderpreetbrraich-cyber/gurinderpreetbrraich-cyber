@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#E9E6D8">
+<meta name="description" content="Play Snake OS on Gurinderpreet's GitHub contribution history. Collect active days, chase a personal best or try today's challenge.">
+<title>Snake OS — CodeHolic Arcade</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script src="engine.js" defer></script>
+<script src="game.js" defer></script>
+</head>
+<body>
+<main id="app">
+<nav><a href="https://github.com/gurinderpreetbrraich-cyber#contribution-arcade">← <span>Back to </span>GitHub</a>
+<div class="options"><button id="audio" aria-pressed="false">Sound off</button><button id="full">Full screen</button></div></nav>
+<section class="window">
+<header><i></i><b></b><span>Snake OS — Arcade Edition</span><b></b><i></i></header>
+<div class="dashboard">
+<div class="name"><img src="icon.svg" width="55" height="60" alt=""><div><h1>SNAKE<em>.exe</em></h1><div class="micro">GURINDERPREET / GB–01</div></div></div>
+<div class="metrics">
+<div>Score<strong id="score">000</strong></div><div>Target<strong id="target">—</strong></div><div>Best<strong id="best">000</strong></div>
+</div>
+</div>
+<div class="modes"><div class="pair"><button id="arcade" aria-pressed="true">Arcade</button><button id="daily" aria-pressed="false">Daily challenge</button></div><div class="micro" id="source">Loading calendar…</div></div>
+<div class="map"><canvas width="1800" height="230" id="map" aria-label="GitHub contribution calendar. Collected dates turn blue."></canvas></div>
+<div class="field">
+<canvas width="1800" height="900" id="board" aria-label="Snake playing field. Use arrow keys, WASD, swipe or directional buttons."></canvas>
+<div id="veil"><div class="dialog"><div class="micro" id="badge">SYSTEM 01</div><h2 id="message">Ready to play?</h2><p id="instructions">Collect orange pixels. Avoid the walls and your tail.</p><div class="actions"><button class="primary" id="start" disabled>Loading…</button><button id="share" hidden>Share score ↗</button></div></div></div>
+</div>
+<div class="tools"><div id="event" aria-live="polite">Arrow keys or WASD to steer · Space to pause</div><div class="options"><button id="pause" disabled>Pause</button><button id="restart" disabled>Restart</button><button id="speed">Normal ▾</button></div></div>
+<footer><span id="stage">STAGE 01</span><span id="status">READY</span><span id="left">— DAYS LEFT</span></footer>
+</section>
+<div class="dpad" aria-label="Directional controls"><button data-dir="up" aria-label="Up">↑</button><button data-dir="left" aria-label="Left">←</button><button data-dir="down" aria-label="Down">↓</button><button data-dir="right" aria-label="Right">→</button></div>
+<div class="legend"><span><i></i>Snake</span><span><i></i>Active day</span><span><i></i>10+ contributions</span><button id="help">How to play</button></div>
+<dialog id="modal"><form method="dialog"><button aria-label="Close" class="x">×</button></form>
+<div id="guide"><div class="micro">ARCADE MANUAL / 01</div><h2>How to play</h2>
+<p>Each orange square is a real day from my GitHub calendar. Collect it to earn that day's contribution count. The five outlined dates on the calendar are in play. Collected dates turn blue.</p>
+<p>Use the arrow keys, WASD, a swipe or the direction buttons. Press Space to pause and R to restart. Walls and your own tail end the run.</p>
+<p>Clear all active days to win. The snake speeds up every three days you collect and grows to a maximum of 32 segments.</p>
+<p>Arcade shuffles the latest calendar each round. Daily Challenge uses the same starting layout, date order and speed for everyone until the next UTC daily refresh. Best scores stay on this device, separately for each mode and speed.</p></div>
+<div id="cardPanel" hidden><div class="micro">CODEHOLIC / SCORE CARD</div><h2>Your run</h2><canvas width="1200" height="630" id="card"></canvas>
+<div class="actions"><button id="save" class="primary">Save PNG</button><button id="send">Share ↗</button><button id="copy">Copy result</button></div><p id="notice" role="status"></p></div>
+</dialog>
+</main></body></html>

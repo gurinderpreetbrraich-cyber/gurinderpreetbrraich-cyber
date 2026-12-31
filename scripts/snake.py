@@ -3,6 +3,8 @@ from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
+import json
+from pathlib import Path
 import re
 import time
 
@@ -231,6 +233,16 @@ text{{font-family:monospace;font-weight:600}}
     return svg
 
 
+def export_calendar(days):
+    # Daily mode keeps the first successful snapshot of the UTC day.
+    path = Path('assets/arcade.json')
+    values = [days[d] for d in sorted(days)]
+    end = max(days).isoformat()
+    previous = json.loads(path.read_text()) if path.exists() else {}
+    frozen = previous['daily'] if previous.get('end') == end else values
+    path.write_text(json.dumps(dict(end=end, arcade=values, daily=frozen))+'\n')
+
+
 def snake():
     end = datetime.now(timezone.utc).date()
     days = fetch(end)
@@ -240,4 +252,6 @@ def snake():
     label = f'{total} contributions across {active} active days'
     section = (f'<img width="100%" src="assets/snake.svg" alt="Snake OS · {label}">\n\n'
                f'<p align="center"><sub>{label} · {min(days):%d %b %Y} – {end:%d %b %Y}</sub></p>')
-    return {'snake':render(days)}, {'snake':section}
+    art = render(days)
+    export_calendar(days)
+    return {'snake':art}, {'snake':section}
