@@ -1,6 +1,7 @@
 """Regenerate profile images from public data. Run from the repository root."""
 from toolkit import toolkit
 from selected import selected
+from snake import snake
 import json
 import re
 import time
@@ -175,7 +176,7 @@ def github():
 def run():
     readme=Path('README.md')
     failures=[]
-    for source in (selected,github,leetcode,toolkit):
+    for source in (selected,github,leetcode,toolkit,snake):
         try:
             images,sections=source()
             md=readme.read_text()

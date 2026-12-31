@@ -108,6 +108,16 @@ _Last updated 31 Dec 2026 · 04:58 UTC_
 
 </details>
 
+## Contribution Arcade
+
+<!-- snake -->
+
+<img width="100%" src="assets/snake.svg" alt="Snake OS · 101 contributions across 12 active days">
+
+<p align="center"><sub>101 contributions across 12 active days · 01 Jan 2026 – 31 Dec 2026</sub></p>
+
+<!-- /snake -->
+
 ## Problem solving
 
 <a href="https://leetcode.com/u/GP_Singh/"><img width="100%" src="assets/leetcode.svg" alt="GP_Singh · LeetCode progress and skills"></a>
