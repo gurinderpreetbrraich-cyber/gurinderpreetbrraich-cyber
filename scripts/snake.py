@@ -247,7 +247,6 @@ def snake():
     label = f'{total} contributions across {active} active days'
     url = f'https://{OWNER}.github.io/{OWNER}/'
     section = (f'<a href="{url}"><img width="100%" src="assets/snake.svg" alt="Play Snake OS · {label}"></a>\n\n'
-               f'<p align="center"><a href="{url}"><b>Play Snake OS ↗</b></a></p>\n\n'
                f'<p align="center"><sub>{label} · {min(days):%d %b %Y} – {end:%d %b %Y}</sub></p>')
     art = render(days)
     export_calendar(days)
