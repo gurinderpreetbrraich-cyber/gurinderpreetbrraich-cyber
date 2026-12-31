@@ -91,3 +91,68 @@ header,.map,.name,.legend,.dpad,footer,#source,#event{display:none}
 .dashboard{float:right;padding:4px 9px}.metrics strong{font-size:16px;margin:0}.metrics{font-size:9px}
 .modes{padding:6px}.field{clear:both}nav{margin:0 0 4px}.tools{padding:4px;justify-content:center}button{padding:6px}
 }
+.switcher,.line,.person,#podium,.panel,.pod {display:flex;align-items:center;gap:10px}
+.switcher{margin:0 var(--pad) 14px;gap:3px}
+.switcher button{font:13px Arial;border:0}
+.switcher [aria-pressed=true],.switcher [aria-pressed=true]:hover{color:white;background:var(--blue)}
+.extra{padding:0 var(--pad) 12px}
+.hero{background:var(--cobalt);color:white;padding:22px 25px;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:14px}
+.hero h2{font-size:clamp(32px,4vw,47px);line-height:1;margin:14px 0;overflow-wrap:anywhere}
+.hero h2 em{font-size:1.08em;color:var(--gold)}
+.hero .micro{color:var(--gold)}
+.hero p{color:#d1d9ff;max-width:270px;margin:0}
+#podium{align-items:end;justify-content:center;gap:5px}
+.pod{flex-direction:column;gap:6px;width:32%;font:12px monospace}
+.pod span{overflow:hidden;white-space:nowrap;max-width:100%;text-overflow:ellipsis}
+.pod div{display:grid;justify-items:center;align-content:center;gap:4px;width:100%;height:70px;border:1px solid #ffffff77;background:#ffffff18}
+.pod div b{font:bold 26px Arial}
+.pod:nth-child(2) div{background:var(--gold);color:var(--ink);height:100px}
+.pod:nth-child(3) div{height:54px}
+.pod:nth-child(2):before{content:"♛";color:var(--gold);font-size:20px;animation:bob 2s infinite}
+@keyframes bob{50%{transform:translateY(-4px)}}
+.pixel{height:32px;width:32px;image-rendering:pixelated;flex-shrink:0}
+.line{justify-content:space-between;margin:17px 0;flex-wrap:wrap}
+h3{margin:0;font-size:21px;letter-spacing:-.8px}
+.panel{background:var(--beige);padding:16px}
+.panel span,#feedback,.extra p{font-size:13px;line-height:1.55}
+#feedback{margin-top:5px}
+#ranks{border:1px solid #ccc9be}
+.row{display:grid;grid-template-columns:44px 1fr 55px 78px 68px;align-items:center;gap:8px;padding:10px 14px;font:13px monospace;border-top:1px solid #d9d6cb;text-align:right}
+.row>:first-child,.person{text-align:left}
+.row.toprow{font:10px monospace;color:var(--muted);letter-spacing:.8px;background:#ebe9df;border:0}
+.row.mine{background:#253ff410;box-shadow:inset 4px 0 var(--blue)}
+.row b{color:var(--blue);font-size:16px}
+.person{min-width:0;font:600 13px Arial;overflow-wrap:anywhere}
+.row.mine .person:after{content:'YOU';color:var(--blue);font:10px monospace}
+.empty{padding:26px;text-align:center}
+#stats,#badges{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#stats{margin:16px 0}
+#stats div,#badges article{padding:15px;border:1px solid #c9c6bb}
+#stats strong{color:var(--blue);letter-spacing:-1px}
+#badges article{background:#ebe9df}
+#badges .earned{background:#fff3da;border-color:#dfa42e}
+#badges b{display:block;margin:10px 0 5px}
+#badges p{margin:0}
+#badges canvas{width:44px;height:44px;image-rendering:pixelated}
+#trophy{justify-self:center}
+#trophy canvas{width:100px;height:100px}
+#nickname{display:block;width:100%;background:white;border:1px solid;padding:11px;font:16px monospace;margin-top:7px}
+#submitNote{color:#a32a12}
+[hidden]{display:none!important}
+@media(max-width:660px){
+.hero{grid-template-columns:1fr;padding:17px}
+.hero h2 br{display:none}.hero h2 em:before{content:" "}
+#trophy{display:none}
+.row{grid-template-columns:23px 1fr 32px 50px 40px;font-size:10px;gap:4px;padding:9px 6px}
+.row b{font-size:12px}.row.toprow{font-size:8px}
+.person{font-size:11px;gap:4px}.person .pixel{width:19px;height:19px}
+.row.mine .person:after{display:none}
+#badges{grid-template-columns:1fr 1fr}
+#stats div,#badges article{padding:9px}#stats strong{font-size:17px}
+.switcher button{font-size:12px;padding:7px}
+.dialog .actions{gap:4px}.dialog .actions button{font-size:10px;padding:8px 6px}
+}
+@media(max-width:375px){.dialog h2{font-size:18px}.dialog{padding:6px}.dialog p{line-height:1.2}.dialog .actions button{font-size:9px;padding:7px 4px}}
+@media(prefers-reduced-motion:reduce){.pod:nth-child(2):before{animation:none}}
+#podium>.pixel{height:85px;width:85px}
+@media(max-height:540px) and (orientation:landscape){.switcher{margin-bottom:2px}.switcher button{padding:4px 8px}.window:has(#play:not([hidden])) .dashboard{display:none}}
