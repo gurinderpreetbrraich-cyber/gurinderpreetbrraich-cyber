@@ -91,42 +91,6 @@ C++ · {lang['C++']} &nbsp; C · {lang.get('C',0)} &nbsp; Streak · {streak} day
     md+=f'\n🏅 50 Days Badge 2026 · 100 Days Badge 2026\n\n_Last updated {NOW}_'
     return {'leetcode':art},{'leetcode':md}
 
-def activity(prs):
-    dates=sorted({d for d,_,_,_ in prs})[-7:]
-    total=Counter(d for d,_,_,_ in prs if d in dates)
-    outside=Counter(d for d,r,_,_ in prs if d in dates and not r.startswith(USER+'/'))
-    repos={r for d,r,_,_ in prs if d in dates}
-    bars=''
-    step=min(14,199/max(total.values()))
-    for i,d in enumerate(dates):
-        x=106+i*106
-        n=total[d]
-        label=datetime.fromisoformat(d).strftime('%b %d').upper()
-        for j in range(n):
-            color='#FFCE77' if j>=n-outside[d] else '#F7F6F1'
-            bars+=f'<rect class="pixel" style="animation-delay:{i*.89+j*.038:.3f}s" x="{x}" y="{404-j*step-step*.79:.2f}" width="52" height="{step*.79:.2f}" fill="{color}"/>'
-        bars+=f'<text x="{x+26}" y="{399-n*step:.1f}" text-anchor="middle" class="m">{n}</text><text x="{x+26}" y="432" class="m" text-anchor="middle">{label}</text>'
-    grid=''.join(f'<path d="M82 {406-i*14}H818" stroke="#F7F6F1" stroke-opacity=".13" stroke-dasharray="4 5"/>' for i in range(16))
-    return svg(555,f'''<rect width="900" height="555" fill="#E9E6D8"/>
-<rect x="32" y="30" width="840" height="500" fill="#191B21"/>
-<rect x="25" y="23" width="840" height="500" fill="#F7F6F1" stroke="#191B21" stroke-width="2"/>
-<rect x="40" y="37" width="15" height="15" fill="none" stroke="#191B21" stroke-width="2"/>
-<path d="M68 38H256M68 42H256M68 46H256M68 50H256M635 38H850M635 42H850M635 46H850M635 50H850" stroke="#191B21"/>
-<text x="445" y="51" text-anchor="middle" class="m" fill="#191B21">Activity Monitor — GitHub HD</text>
-<rect x="26" y="65" width="838" height="421" fill="#1222B5"/>
-<g fill="#F7F6F1"><text x="64" y="150" font-size="80" class="b">{sum(total.values())}<tspan fill="#FFCE77">.</tspan></text>
-<text x="67" y="175" class="m">PULL REQUESTS</text>
-<g text-anchor="end"><text x="817" y="107" class="m">{len(repos):02} REPOSITORIES</text>
-<text x="817" y="134" class="m">{sum(outside.values()):02} EXTERNAL PRs</text>
-<text x="817" y="161" class="m" fill="#FFCE77">● ACTIVITY LOG</text></g>
-{grid}{bars}
-<g class="scanner"><path d="M83 188V409" stroke="#FFCE77" stroke-width="2"/><path d="M77 188H89L83 196Z" fill="#FFCE77"/></g>
-<rect x="67" y="455" width="12" height="12"/><text x="89" y="466" class="m">PERSONAL REPOS</text>
-<rect x="321" y="455" width="12" height="12" fill="#FFCE77"/><text x="343" y="466" class="m">OPEN SOURCE</text></g>
-<text x="43" y="510" class="m">{sum(total.values())} ITEMS / {len(dates):02} ACTIVE DATES</text>
-<text x="846" y="510" text-anchor="end" class="m">{dates[0]} — {dates[-1]}</text>''',
-    '.scanner{animation:scan 10s linear infinite}.pixel{animation:load 10s ease-in-out infinite}@keyframes load{0%,100%{opacity:.32}8%,85%{opacity:1}95%{opacity:.6}}@keyframes scan{0%{transform:translateX(0);opacity:0}3%{opacity:1}75%{transform:translateX(733px);opacity:1}80%,100%{transform:translateX(733px);opacity:0}}')
-
 def github():
     prs={}
     for page in range(1,11):
@@ -171,7 +135,7 @@ def github():
             continue
         desc=descriptions.get(n,'Pull request') if r in projects else 'Pull request'
         md+=f'- [{r.split("/")[-1]} #{n}](https://github.com/{r}/pull/{n}) — {desc} ({s})\n'
-    return {'activity':activity(list(prs.values())),'open-source':art},{'github':md+'\n</details>','updated':f'_Last updated {NOW}_'}
+    return {'open-source':art},{'github':md+'\n</details>'}
 
 def run():
     readme=Path('README.md')

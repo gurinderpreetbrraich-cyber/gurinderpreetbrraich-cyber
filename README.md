@@ -4,7 +4,7 @@
 <a href="https://github.com/gurinderpreetbrraich-cyber?tab=repositories">Repositories</a> ·
 <a href="https://argus-gules-omega.vercel.app">Live project</a> ·
 <a href="#open-source-contributions">Open source</a> ·
-<a href="#activity-monitor">Activity</a>
+<a href="#contribution-arcade">Arcade</a>
 </p>
 
 I'm **Gurinderpreet Singh Brraich**, a computer science undergraduate at Thapar Institute of Engineering & Technology.
@@ -100,23 +100,6 @@ My contributions span machine learning documentation, static analysis, developer
 </details>
 
 <!-- /github -->
-
-## Activity Monitor
-
-<a href="https://github.com/gurinderpreetbrraich-cyber?tab=overview"><img width="100%" src="assets/activity.svg" alt="Public pull requests grouped by active date"></a>
-
-<details>
-<summary>About this visualization</summary>
-
-Each block represents a public pull request I opened. Ivory blocks are for my repositories and orange blocks are for external projects. The chart shows the seven most recent active dates in UTC.
-
-<!-- updated -->
-
-_Last updated 31 Dec 2026 · 14:29 UTC_
-
-<!-- /updated -->
-
-</details>
 
 ## Contribution Arcade
 
