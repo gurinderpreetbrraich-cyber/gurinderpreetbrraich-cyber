@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '17 */6 * * *'
   workflow_dispatch:
+    inputs:
+      verify_gemini:
+        description: Test one uncached Gemini artwork request
+        type: boolean
+        default: false
   push:
     paths:
       - scripts/*.py
@@ -32,3 +37,9 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Refresh public profile statistics"
           git push
+
+      - name: Verify live Gemini artwork
+        if: ${{ !cancelled() && (inputs.verify_gemini == true || (github.event_name == 'push' && github.event.head_commit.message == 'Verify live Gemini artwork generation')) }}
+        env:
+          GEMINI_FREE_API_KEY: ${{ secrets.GEMINI_FREE_API_KEY }}
+        run: python3 scripts/check_gemini.py
