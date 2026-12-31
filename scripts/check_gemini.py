@@ -28,6 +28,12 @@ def check():
                 return original(*args)
             except urllib.error.HTTPError as e:
                 raise SystemExit(f'Gemini HTTP {e.code}') from None
+            except ValueError as e:
+                reason = str(e) if str(e) in {
+                    'Invalid scene','Invalid layer','Invalid style','Invalid number',
+                    'Invalid coordinates','Invalid radius','Invalid rectangle',
+                    'Invalid path','Static plan'} else type(e).__name__
+                raise SystemExit('Gemini response failed: '+reason) from None
             except Exception as e:
                 raise SystemExit('Gemini response failed: ' + type(e).__name__) from None
 
