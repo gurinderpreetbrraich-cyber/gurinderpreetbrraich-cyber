@@ -112,7 +112,7 @@ Each block represents a public pull request I opened. Ivory blocks are for my re
 
 <!-- updated -->
 
-_Last updated 31 Dec 2026 · 14:08 UTC_
+_Last updated 31 Dec 2026 · 14:11 UTC_
 
 <!-- /updated -->
 
@@ -122,9 +122,11 @@ _Last updated 31 Dec 2026 · 14:08 UTC_
 
 <!-- snake -->
 
-<img width="100%" src="assets/snake.svg" alt="Snake OS · 104 contributions across 12 active days">
+<a href="https://gurinderpreetbrraich-cyber.github.io/gurinderpreetbrraich-cyber/"><img width="100%" src="assets/snake.svg" alt="Play Snake OS · 105 contributions across 12 active days"></a>
 
-<p align="center"><sub>104 contributions across 12 active days · 01 Jan 2026 – 31 Dec 2026</sub></p>
+<p align="center"><a href="https://gurinderpreetbrraich-cyber.github.io/gurinderpreetbrraich-cyber/"><b>Play Snake OS ↗</b></a> · Arcade &amp; Daily Challenge</p>
+
+<p align="center"><sub>105 contributions across 12 active days · 01 Jan 2026 – 31 Dec 2026</sub></p>
 
 <!-- /snake -->
 
@@ -157,7 +159,7 @@ C++ · 268 &nbsp; C · 1 &nbsp; Streak · 70 days
 
 🏅 50 Days Badge 2026 · 100 Days Badge 2026
 
-_Last updated 31 Dec 2026 · 14:08 UTC_
+_Last updated 31 Dec 2026 · 14:11 UTC_
 
 <!-- /leetcode -->
 
