@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 178" width="900" height="178">
+<style>text{font-family:Arial,Helvetica,sans-serif}.m{font:14px monospace;letter-spacing:1px}.b{font-weight:bold;letter-spacing:-3px}.packet{animation:merge 4s ease-in-out infinite}@keyframes merge{0%{transform:translate(0,0);opacity:0}12%{opacity:1}32%{transform:translate(0,22px)}66%{transform:translate(-67px,38px)}85%{transform:translate(-72px,57px);opacity:1}100%{transform:translate(-72px,57px);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="900" height="178" fill="#F7F6F1"/>
+<text x="36" y="39" class="m" fill="#494C55">OPEN SOURCE / CONTRIBUTION RECORD</text>
+<text x="34" y="130" class="b" font-size="70" fill="#253FF4">05</text>
+<g font-size="20" fill="#191B21" font-weight="bold"><text x="152" y="104">Merged pull</text><text x="152" y="132">requests</text>
+<path d="M349 62V145" stroke="#191B21" opacity=".3"/>
+<text x="383" y="130" class="b" font-size="70" fill="#253FF4">03</text>
+<text x="495" y="104">External</text><text x="495" y="132">projects</text></g>
+<g stroke="#253FF4" stroke-width="5" fill="#F7F6F1"><path d="M724 57V126M796 57V81Q796 101 776 101H745Q724 101 724 120" fill="none"/>
+<circle cx="724" cy="49" r="9"/><circle cx="796" cy="49" r="9"/><circle cx="724" cy="134" r="9"/></g>
+<circle class="packet" cx="796" cy="64" r="7" fill="#FFCE77" stroke="#191B21" stroke-width="1.5"/></svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 413" width="900" height="413">
+<style>text{font-family:Arial,Helvetica,sans-serif}.m{font:14px monospace;letter-spacing:1.5px}.b{font-weight:bold;letter-spacing:-3px}.s{font-family:Georgia,serif;font-style:italic;letter-spacing:-3px}.mac{animation:float 7s ease-in-out infinite}.eyes{transform-origin:175px 120px;animation:blink 5s infinite}.happy{animation:happy 12s infinite}.boot{animation:boot 12s infinite}@keyframes float{50%{transform:translateY(-5px)}}@keyframes blink{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.08)}}@keyframes happy{0%,65%,100%{opacity:1}69%,95%{opacity:0}}@keyframes boot{0%,65%,100%{opacity:0}69%,95%{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="900" height="413" fill="#F7F6F1"/>
+<rect x="39" y="34" width="28" height="28" fill="#253FF4"/>
+<text x="44" y="55" fill="#fff" font-size="19" font-weight="bold">G.</text>
+<text x="79" y="54" fill="#191B21" font-size="17" font-weight="bold">CodeHolic</text>
+<text x="859" y="52" text-anchor="end" class="m" fill="#494C55">SYSTEM 01 / GB</text>
+<text x="39" y="117" class="m" fill="#494C55">COMPUTER SCIENCE  /  INDIA</text>
+<text x="35" y="184" class="b" font-size="65" fill="#191B21">Gurinderpreet</text>
+<text x="35" y="245" class="b" font-size="65" fill="#191B21">Singh</text>
+<text x="35" y="311" class="s" font-size="77" fill="#253FF4">Brraich.</text>
+<g transform="translate(486 23) scale(1.02)"><defs>
+<linearGradient id="case" x2=".9" y2="1"><stop stop-color="#f9f6e9"/><stop offset=".5" stop-color="#E9E6D8"/><stop offset="1" stop-color="#d4d0bf"/></linearGradient>
+<linearGradient id="side"><stop stop-color="#c6c2b1"/><stop offset="1" stop-color="#a39e8b"/></linearGradient>
+<linearGradient id="crt" x2="1" y2="1"><stop stop-color="#253FF4"/><stop offset="1" stop-color="#1222B5"/></linearGradient>
+<pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#253FF4" opacity=".22"/></pattern>
+<pattern id="scan" width="3" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H3" stroke="#081e76" stroke-width=".7" opacity=".3"/></pattern>
+<filter id="shadow"><feGaussianBlur stdDeviation="8"/></filter></defs>
+<rect x="28" y="37" width="348" height="278" fill="url(#dots)"/>
+<ellipse cx="217" cy="313" rx="147" ry="22" fill="#4a422b" opacity=".19" filter="url(#shadow)"/>
+<g class="mac">
+<path d="M94 48L143 23H306Q319 24 321 37L325 244 277 275V63Z" fill="url(#side)" stroke="#8f8b7b"/>
+<path d="M94 48L143 23H306L265 48Z" fill="#f0eddf" stroke="#b9b5a5"/>
+<path stroke="#797663" stroke-width="2" d="M292 82l21-12M292 88l21-12M292 94l21-12M292 100l21-12M292 106l21-12M292 112l21-12M292 118l21-12"/>
+<path d="M102 249H279L276 286 105 286Z" fill="#bbb6a3"/><path d="M276 286L318 258 321 231 278 250Z" fill="#999482"/>
+<rect x="79" y="45" width="201" height="232" rx="16" fill="url(#case)" stroke="#b1ad9b" stroke-width="1.5"/>
+<path d="M85 62Q86 50 98 50H259" fill="none" stroke="#fffdf5" stroke-width="3"/>
+<rect x="95" y="61" width="168" height="154" rx="16" fill="#c0bba8"/>
+<rect x="98" y="65" width="162" height="148" rx="15" fill="#d3cfbf"/>
+<rect x="103" y="70" width="152" height="137" rx="16" fill="#2d3041"/>
+<rect x="109" y="76" width="140" height="125" rx="14" fill="url(#crt)"/>
+<rect x="109" y="76" width="140" height="125" rx="14" fill="url(#scan)"/>
+<g class="happy" fill="#F7F6F1">
+<path class="eyes" d="M151 111h8v18h-8zM193 111h8v18h-8z"/>
+<path d="M145 143v8h8v6h8v5h30v-5h8v-6h8v-8" stroke="#F7F6F1" stroke-width="5" fill="none"/>
+<text x="179" y="186" text-anchor="middle" style="font:11px monospace">hello, world.</text></g>
+<g class="boot" opacity="0" fill="#F7F6F1" font-size="12">
+<text x="120" y="106">&gt; booting...</text><text x="120" y="128">&gt; codeholic</text><text x="120" y="150">&gt; ready.</text><text x="120" y="174" fill="#FFCE77">$ _</text></g>
+<rect x="179" y="232" width="79" height="10" rx="4" fill="#b2ad99"/><rect x="183" y="234" width="71" height="5" rx="2.5" fill="#37372e"/>
+<rect x="244" y="246" width="8" height="3" fill="#5e8d68"/>
+<rect x="99" y="231" width="23" height="23" rx="3" fill="#253FF4"/>
+<text x="110" y="247" text-anchor="middle" fill="#fff" font-size="14" font-weight="bold">G.</text>
+<text x="177" y="264" text-anchor="middle" font-size="7" letter-spacing="1" fill="#787465">SYSTEM 01</text></g>
+<path d="M73 288H261L288 324 43 325Z" fill="#b9b4a3" stroke="#9b9585"/>
+<path d="M73 282H261L288 318 43 319Z" fill="#e9e6d8" stroke="#b7b2a0"/><rect x="75" y="286.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="89" y="286.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="103" y="286.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="117" y="286.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="131" y="286.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="145" y="286.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="159" y="286.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="173" y="286.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="187" y="286.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="201" y="286.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="215" y="286.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="229" y="286.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="243" y="286.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="69" y="293.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="83" y="293.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="97" y="293.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="111" y="293.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="125" y="293.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="139" y="293.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="153" y="293.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="167" y="293.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="181" y="293.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="195" y="293.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="209" y="293.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="223" y="293.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="237" y="293.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="63" y="301.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="77" y="301.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="91" y="301.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="105" y="301.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="119" y="301.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="133" y="301.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="147" y="301.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="161" y="301.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="175" y="301.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="189" y="301.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="203" y="301.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="217" y="301.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="231" y="301.0" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="57" y="308.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="71" y="308.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="85" y="308.5" width="110" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="197" y="308.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="211" y="308.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/><rect x="225" y="308.5" width="12" height="5.7" rx="1" fill="#f8f5e9" stroke="#a7a28e" stroke-width=".6"/>
+<path d="M300 275Q358 259 356 299" fill="none" stroke="#b6ad9a" stroke-width="2"/>
+<path d="M319 291Q339 282 352 294L365 318Q355 332 328 325L316 305Q312 296 319 291Z" fill="#ddd9c9" stroke="#aba693"/>
+<path d="M316 302L353 300M335 288L339 301" stroke="#aaa391" fill="none"/>
+<path d="M348 122v32M332 138h32M337 127l22 22M359 127l-22 22M43 157v22M32 168h22" stroke="#253FF4" stroke-width="2"/></g>
+<path d="M39 355H861" stroke="#191B21"/>
+<g fill="#191B21"><text x="40" y="387" class="m">01 / ARTIFICIAL INTELLIGENCE</text><text x="385" y="387" class="m">02 / SECURITY</text><text x="674" y="387" class="m">03 / OPEN SOURCE</text></g></svg>

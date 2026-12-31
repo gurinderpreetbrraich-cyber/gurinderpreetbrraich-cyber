@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 285" width="900" height="285">
+<style>text{font-family:Arial,Helvetica,sans-serif}.m{font:14px monospace;letter-spacing:1.5px}.b{font-weight:bold;letter-spacing:-3px}.s{font-family:Georgia,serif;font-style:italic;letter-spacing:-3px}.star{animation:spin 24s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="900" height="285" fill="#171922"/>
+<text x="40" y="43" fill="#FFCE77" class="m">07 / CONTACT</text>
+<text x="34" y="121" font-size="76" class="b" fill="#F7F6F1">Let's build</text>
+<text x="34" y="202" font-size="88" class="s" fill="#FFCE77">something.</text>
+<g transform="translate(750 128)"><g class="star" stroke="#FFCE77" stroke-width="11"><path d="M-76 0H76M0 -76V76M-54 -54L54 54M-54 54L54 -54"/></g></g>
+<path d="M40 232H860" stroke="#F7F6F1" opacity=".25"/>
+<text x="40" y="262" class="m" fill="#F7F6F1">GURINDERPREET SINGH BRRAICH</text>
+<text x="860" y="262" text-anchor="end" class="m" fill="#FFCE77">CODEHOLIC / SYSTEM 01</text></svg>
