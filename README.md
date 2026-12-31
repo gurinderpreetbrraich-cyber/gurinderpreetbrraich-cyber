@@ -141,12 +141,21 @@ _Last updated 31 Dec 2026 · 04:26 UTC_
 
 ## Tools & technologies
 
-| Area | Tools |
-| --- | --- |
-| **Languages** | Python, C/C++, JavaScript, HTML/CSS |
-| **Frontend** | React, Tailwind CSS, shadcn/ui, Vite |
-| **Data** | NumPy, pandas, Matplotlib, Seaborn |
-| **Developer tools** | Git, GitHub, Vercel, VS Code |
+<img width="100%" src="assets/toolkit.svg" alt="Developer toolkit grouped by language, frontend, graphics, backend, AI and development tools">
+
+<details>
+<summary>View the full toolkit and where I use it</summary>
+
+- **Languages** — Python · C · C++ · Go · JavaScript · TypeScript
+- **Frontend** — React · Next.js · Tailwind CSS · shadcn/ui · Vite · HTML · CSS
+- **Graphics** — Three.js · WebGL · GSAP · SVG · Lenis
+- **Backend** — Node.js · PostgreSQL · OpenAPI · Clerk · Vercel Functions
+- **AI & data** — Gemini API · NumPy · pandas · Matplotlib · Seaborn
+- **Dev tools** — Git · GitHub Actions · Docker Compose · Vercel · VS Code · ESLint
+
+[Argus](https://github.com/gurinderpreetbrraich-cyber/argus) combines React, Three.js and the Gemini API. [PQC Scanner](https://github.com/gurinderpreetbrraich-cyber/pqc-scanner) pairs a Go API and PostgreSQL with a Next.js frontend. Python and GitHub Actions refresh the statistics on this profile.
+
+</details>
 
 <br>
 
