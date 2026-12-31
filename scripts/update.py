@@ -1,5 +1,6 @@
 """Regenerate profile images from public data. Run from the repository root."""
 from toolkit import toolkit
+from selected import selected
 import json
 import re
 import time
@@ -174,7 +175,7 @@ def github():
 def run():
     readme=Path('README.md')
     failures=[]
-    for source in (github,leetcode,toolkit):
+    for source in (selected,github,leetcode,toolkit):
         try:
             images,sections=source()
             md=readme.read_text()
@@ -186,6 +187,10 @@ def run():
             for name,value in images.items():
                 Path(f'assets/{name}.svg').write_text(value)
             readme.write_text(md)
+            if source is selected:
+                for stale in Path('assets').glob('pin-[1-6].svg'):
+                    if stale.stem not in images:
+                        stale.unlink()
             print('Updated',source.__name__)
         except Exception as error:
             print(f'::warning::{source.__name__} update failed: {error}')

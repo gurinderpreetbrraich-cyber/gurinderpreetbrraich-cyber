@@ -23,6 +23,8 @@ I build tools for AI reasoning and software security, and contribute to open-sou
 
 ## Selected work
 
+<!-- selected -->
+
 <a href="https://github.com/gurinderpreetbrraich-cyber/argus"><img width="100%" src="assets/argus.svg" alt="Argus · Reasoning integrity auditor"></a>
 
 Argus breaks AI reasoning into individual claims and checks for contradictions, logical inconsistencies and unsupported conclusions.
@@ -58,6 +60,8 @@ Track post-quantum TLS readiness, compare historical reports and monitor changes
 A Go API and background worker handle assessments. The Next.js dashboard presents evidence, historical comparisons and recurring monitoring.
 
 </details>
+
+<!-- /selected -->
 
 ## Open-source contributions
 
